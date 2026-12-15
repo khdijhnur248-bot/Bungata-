@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Bungata (Bunga Kita) - an interactive botanical gallery of flowers and plants associated with Makassar City and South Sulawesi, Indonesia. Discover real photographs, botanical facts, and cultural heritage." />
+  <meta name="theme-color" content="#52B788" />
+  <title>Bungata &middot; Bunga Kita &mdash; Makassar Flower Gallery</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo/bungata-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bungata home">
+        <img src="assets/logo/bungata-logo.svg" alt="Bungata logo - a five-petal flower beside the word Bungata" class="brand-logo" width="180" height="54" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#heritage">Heritage</a></li>
+          <li><a href="#attribution">Credits</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-petals" aria-hidden="true">
+        <span class="petal p1"></span>
+        <span class="petal p2"></span>
+        <span class="petal p3"></span>
+        <span class="petal p4"></span>
+        <span class="petal p5"></span>
+      </div>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Makassar &amp; South Sulawesi &middot; Indonesia</p>
+        <h1 id="hero-title" class="hero-title">Bungata <span class="hero-title-sub">Bunga Kita</span></h1>
+        <p class="hero-tagline">Discover the beauty of South Sulawesi, one flower at a time.</p>
+        <p class="hero-lead">
+          A colourful digital botanical gallery where real photographs and honest descriptions bring
+          together the botanical facts, local identity and cultural heritage of flowers associated with
+          Makassar and the surrounding region. <em>Bungata</em> means <strong>&ldquo;our flowers&rdquo;</strong>
+          &mdash; a shared garden for everyone curious about South Sulawesi&rsquo;s flora.
+        </p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">Explore the Collection</a>
+          <a href="#about" class="btn btn-ghost">What is Bungata?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= ABOUT ============================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-eyebrow">Welcome</p>
+          <h2 id="about-title">What does &ldquo;Bungata &mdash; Bunga Kita&rdquo; mean?</h2>
+          <img src="assets/batik-motifs/flourish.svg" alt="" class="section-flourish" aria-hidden="true" />
+        </header>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">&#127807;</span>
+            <h3>Three ideas in one gallery</h3>
+            <p>
+              Every entry weaves together three threads. <strong>Botanical information</strong> &mdash; scientific
+              names, physical traits, colours, fragrance and growing environments. <strong>Local identity</strong>
+              &mdash; the local and common names used around Makassar and where a plant is reported to grow.
+              <strong>Cultural heritage</strong> &mdash; traditional uses, meanings and ceremonial associations,
+              always clearly marked when evidence is thin.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">&#127800;</span>
+            <h3>Honest, not invented</h3>
+            <p>
+              We do not invent traditions or fabricate exact locations. Where reliable documentation is
+              missing, the entry says so plainly with labels such as <em>&ldquo;Further research required&rdquo;</em>
+              or <em>&ldquo;Not yet verified&rdquo;</em>. General Indonesian customs are never quietly passed off as
+              Makassar customs. Scientific names follow accepted botanical usage.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">&#129716;</span>
+            <h3>Real photographs</h3>
+            <p>
+              The gallery uses genuine botanical photographs &mdash; not cartoons, illustrations or renders.
+              Each image carries its source and licence in the <a href="#attribution">Credits</a> section.
+              If a photograph ever fails to load, the card shows a clearly labelled fallback with the
+              flower&rsquo;s name, so the layout stays intact and nothing is hidden.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURED ============================= -->
+    <section class="section featured" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-eyebrow">Featured blooms</p>
+          <h2 id="featured-title">A first look at the garden</h2>
+          <img src="assets/batik-motifs/flourish.svg" alt="" class="section-flourish" aria-hidden="true" />
+        </header>
+        <p class="section-lead">
+          Six species open the catalogue &mdash; from the everyday hibiscus of Makassar&rsquo;s home gardens to
+          the rare black orchid of Sulawesi&rsquo;s humid forests. Tap any card to open the full botanical
+          and cultural profile.
+        </p>
+        <div class="featured-grid" id="featuredGrid" aria-live="polite">
+          <!-- Featured cards injected by js/main.js -->
+          <p class="loading-note" role="status">Loading featured flowers&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= GALLERY + FILTERS ============================= -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-eyebrow">The collection</p>
+          <h2 id="gallery-title">Interactive flower gallery</h2>
+          <img src="assets/batik-motifs/flourish.svg" alt="" class="section-flourish" aria-hidden="true" />
+        </header>
+
+        <form class="controls" id="controls" aria-label="Search and filter the gallery" autocomplete="off">
+          <div class="search-wrap">
+            <label for="searchInput" class="visually-hidden">Search flowers</label>
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input type="search" id="searchInput" name="search"
+                   placeholder="Search by name, scientific name, description or area&hellip;"
+                   aria-describedby="searchHint" />
+            <button type="button" id="clearSearch" class="clear-btn" aria-label="Clear search text" hidden>&times;</button>
+          </div>
+          <p id="searchHint" class="visually-hidden">Type a local name, common name, scientific name, description word, or a place such as Tamalate or Gowa.</p>
+
+          <fieldset class="filter-group" aria-labelledby="colorLegend">
+            <legend id="colorLegend">Colour <span class="hint-local">(Makassar terms)</span></legend>
+            <div class="chips" id="colorChips"><!-- injected --></div>
+          </fieldset>
+
+          <fieldset class="filter-group" aria-labelledby="fragLegend">
+            <legend id="fragLegend">Fragrance</legend>
+            <div class="chips" id="fragranceChips"><!-- injected --></div>
+          </fieldset>
+
+          <fieldset class="filter-group" aria-labelledby="cultLegend">
+            <legend id="cultLegend">Cultural status</legend>
+            <div class="chips" id="culturalChips"><!-- injected --></div>
+          </fieldset>
+
+          <fieldset class="filter-group geo-group" aria-labelledby="geoLegend">
+            <legend id="geoLegend">Reported growing area</legend>
+            <div class="chips chips-wrap" id="geoChips"><!-- injected --></div>
+            <p class="filter-note">These are research references, not confirmed natural habitats for every species. Entries distinguish habitats, gardens, and conservation collections.</p>
+          </fieldset>
+
+          <div class="controls-actions">
+            <span class="result-count" id="resultCount" aria-live="polite"></span>
+            <button type="button" id="clearFilters" class="btn btn-ghost btn-sm">Clear filters</button>
+          </div>
+        </form>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+          <!-- Flower cards injected by js/main.js -->
+        </div>
+
+        <p class="empty-state" id="emptyState" hidden>
+          <span class="empty-icon" aria-hidden="true">&#127803;</span><br />
+          No flowers match your search and filters.<br />
+          <button type="button" class="btn btn-ghost btn-sm" id="emptyClear">Clear filters</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================= HERITAGE ============================= -->
+    <section class="section heritage" id="heritage" aria-labelledby="heritage-title">
+      <div class="container heritage-inner">
+        <header class="section-head">
+          <p class="section-eyebrow">Why this matters</p>
+          <h2 id="heritage-title">Botanical and cultural heritage of South Sulawesi</h2>
+          <img src="assets/batik-motifs/flourish.svg" alt="" class="section-flourish" aria-hidden="true" />
+        </header>
+        <div class="heritage-text">
+          <p>
+            South Sulawesi sits at the meeting point of coast, karst and highland &mdash; from the coral
+            reefs and settlements along the Makassar coast to the limestone karsts of Maros and Pangkep,
+            the foothills of Mount Bawakaraeng and the cool Malino highlands. That range of environments
+            shapes a genuinely varied plant life: ornamental hibiscus in city gardens, fragrant champaca
+            and jasmine tended near homes, the drooping petals of ylang-ylang, the rare black orchid of
+            humid forests, and the sturdy Palmyra palm of the coast.
+          </p>
+          <p>
+            Flowers here are more than decoration. They appear in everyday gardens, in traditional
+            ceremonies and in regional livelihoods. <strong>Bungata</strong> tries to record that
+            relationship honestly: which facts are well documented, which uses are widely reported
+            across Indonesia, and which specific Makassar or South Sulawesi customs still need
+            verification. The result is a living catalogue, open to correction as better sources
+            become available.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= ATTRIBUTION / CREDITS ============================= -->
+    <section class="section credits" id="attribution" aria-labelledby="credits-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-eyebrow">Credits &amp; sources</p>
+          <h2 id="credits-title">Photographs, licences and sources</h2>
+          <img src="assets/batik-motifs/flourish.svg" alt="" class="section-flourish" aria-hidden="true" />
+        </header>
+        <p class="section-lead">
+          Every photograph in Bungata is a genuine botanical image re-hosted for reliable loading.
+          Sources, photographers (where known) and licence notes are listed below and in the
+          <code>LICENSES-AND-ATTRIBUTION.md</code> file shipped with the project.
+        </p>
+        <div class="table-wrap">
+          <table class="credits-table" id="creditsTable">
+            <caption class="visually-hidden">Image credits and licences per flower</caption>
+            <thead>
+              <tr><th scope="col">Flower</th><th scope="col">Source</th><th scope="col">Licence / note</th></tr>
+            </thead>
+            <tbody><!-- injected --></tbody>
+          </table>
+        </div>
+        <p class="credits-note">
+          Botanical and cultural descriptions are summaries of widely available reference material and
+          are labelled &ldquo;Further research required&rdquo; where specific Makassar documentation could
+          not be confirmed. See the README for the full source list.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo/bungata-logo.svg" alt="Bungata logo" width="160" height="48" />
+        <p>Bungata &mdash; Bunga Kita. A community botanical gallery for Makassar and South Sulawesi.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#heritage">Heritage</a></li>
+          <li><a href="#attribution">Credits</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Bungata &middot; Bunga Kita. Built with HTML, CSS and vanilla JavaScript. Content licensed under CC BY 4.0 where not otherwise stated.</p>
+  </footer>
+
+  <!-- ============================= DETAIL MODAL ============================= -->
+  <div class="modal" id="flowerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Close detail view">&times;</button>
+      <div class="modal-body" id="modalBody"><!-- injected --></div>
+    </div>
+  </div>
+
+  <script src="js/flowers.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

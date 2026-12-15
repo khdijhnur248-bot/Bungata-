@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="Bungata logo">
+  <title>Bungata</title>
+  <desc>Bungata - Bunga Kita. A botanical wordmark with a five-petal flower mark.</desc>
+  <defs>
+    <linearGradient id="petalA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="100%" stop-color="#F25C54"/>
+    </linearGradient>
+    <linearGradient id="petalB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB347"/>
+      <stop offset="100%" stop-color="#FF8C42"/>
+    </linearGradient>
+    <linearGradient id="petalC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD93D"/>
+      <stop offset="100%" stop-color="#F6C90E"/>
+    </linearGradient>
+    <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#52B788"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+  </defs>
+  <!-- Flower mark: five petals around a centre, with a small leaf -->
+  <g transform="translate(46,48)">
+    <!-- Leaves behind petals -->
+    <path d="M -6 8 C -26 14, -34 30, -28 40 C -14 36, -8 22, -6 8 Z" fill="url(#leafG)" opacity="0.85"/>
+    <path d="M 6 8 C 26 14, 34 30, 28 40 C 14 36, 8 22, 6 8 Z" fill="url(#leafG)" opacity="0.7"/>
+    <!-- Five petals -->
+    <g>
+      <ellipse cx="0" cy="-26" rx="12" ry="20" fill="url(#petalA)"/>
+      <ellipse cx="24.7" cy="-8" rx="12" ry="20" fill="url(#petalB)" transform="rotate(72 0 0)"/>
+      <ellipse cx="15.3" cy="21" rx="12" ry="20" fill="url(#petalC)" transform="rotate(144 0 0)"/>
+      <ellipse cx="-15.3" cy="21" rx="12" ry="20" fill="url(#petalA)" transform="rotate(216 0 0)"/>
+      <ellipse cx="-24.7" cy="-8" rx="12" ry="20" fill="url(#petalB)" transform="rotate(288 0 0)"/>
+    </g>
+    <!-- Staminal column / centre -->
+    <circle cx="0" cy="0" r="7" fill="#FFF3B0"/>
+    <circle cx="0" cy="0" r="3.5" fill="#F25C54"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="92" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="40" font-weight="700" fill="#2D6A4F" letter-spacing="0.5">Bungata</text>
+  <text x="94" y="78" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="12" font-weight="500" fill="#6B705C" letter-spacing="2.5">BUNGA KITA</text>
+</svg>

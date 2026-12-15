@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Small favicon mark: single five-petal flower, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bungata favicon">
+  <defs>
+    <linearGradient id="pA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6B6B"/><stop offset="100%" stop-color="#F25C54"/>
+    </linearGradient>
+    <linearGradient id="pB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB347"/><stop offset="100%" stop-color="#FF8C42"/>
+    </linearGradient>
+    <linearGradient id="pC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD93D"/><stop offset="100%" stop-color="#F6C90E"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(32,32)">
+    <ellipse cx="0" cy="-17" rx="8" ry="13" fill="url(#pA)"/>
+    <ellipse cx="16.2" cy="-5.2" rx="8" ry="13" fill="url(#pB)" transform="rotate(72 0 0)"/>
+    <ellipse cx="10" cy="13.7" rx="8" ry="13" fill="url(#pC)" transform="rotate(144 0 0)"/>
+    <ellipse cx="-10" cy="13.7" rx="8" ry="13" fill="url(#pA)" transform="rotate(216 0 0)"/>
+    <ellipse cx="-16.2" cy="-5.2" rx="8" ry="13" fill="url(#pB)" transform="rotate(288 0 0)"/>
+    <circle cx="0" cy="0" r="5" fill="#FFF3B0"/>
+    <circle cx="0" cy="0" r="2.3" fill="#F25C54"/>
+  </g>
+</svg>
